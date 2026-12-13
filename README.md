@@ -53,7 +53,7 @@ Coordinates: `com.maxmaster.materialmascot:mascot:1.0.0`
 Until the artifact is on a remote repository, publish it locally once and consume it via `mavenLocal()`:
 
 ```bash
-git clone https://github.com/maxmaster/material-mascot.git
+git clone https://github.com/maxmaster55/material-mascot.git
 cd material-mascot
 ./gradlew :mascot:publishToMavenLocal
 ```
